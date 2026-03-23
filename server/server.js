@@ -7,7 +7,9 @@ dotenv.config();
 
 const app = express();
 
-app.use(cors());
+app.use(cors({
+    origin: "https://69c097f7fd0be640e73cef73--spectacular-basbousa-d2f67c.netlify.app"
+}));
 app.use(express.json());
 
 mongoose
