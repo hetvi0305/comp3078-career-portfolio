@@ -1,0 +1,57 @@
+# ========================
+# Node modules (both client & server)
+# ========================
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# ========================
+# Environment variables
+# ========================
+.env
+server/.env
+client/.env
+
+# ========================
+# Logs
+# ========================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================
+# OS files
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Build / dist folders
+# ========================
+client/dist/
+client/build/
+server/build/
+
+# ========================
+# Vite files
+# ========================
+client/.vite/
+
+# ========================
+# Cache
+# ========================
+.cache/
+*.cache
+
+# ========================
+# VS Code / IDE
+# ========================
+.vscode/
+.idea/
+
+# ========================
+# Misc
+# ========================
+*.local
